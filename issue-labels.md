@@ -5,6 +5,7 @@ Issue types
 
 * **bug:** The issue describe a behavior that was never intended and that shouldn't happen.
 * **feature:** The issue describe a behavior that isn't present yet but that we wish would be.
+* **documentation:** The issue describe an improvement to make to the documentation.
 
 Workflow status
 ---
