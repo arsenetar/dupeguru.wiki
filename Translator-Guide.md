@@ -78,7 +78,7 @@ If your text editor lets you choose an encoding to save your file to, make sure 
 
 ## See the results live
 
-To see the results of you translation, you have to be able to [build dupeGuru from source](https://github.com/hsoft/dupeguru#how-to-build-dupeguru-from-source). Then, the steps to follow depend on the situation.
+To see the results of your translation, you have to be able to [build dupeGuru from source](https://github.com/hsoft/dupeguru#how-to-build-dupeguru-from-source). Then, the steps to follow depend on the situation.
 
 ### Transifex
 
