@@ -1,6 +1,6 @@
 # Reporting issues
 
-Want to report a bug or suggest a feature? Great, go ahead! To make issue managing easier, please try to follow the guidelines below.
+Want to report a bug or suggest a feature? Great, [go ahead](https://github.com/hsoft/dupeguru/issues)! To make issue managing easier, please try to follow the guidelines below.
 
 ## Duplicates
 
@@ -12,7 +12,7 @@ For most issues, the guideline is simply to have a descriptive title. For "crash
 
 ## Labels
 
-There are 3 kinds of [labels](https://github.com/hsoft/dupeguru/labels) in the [issue system](https://github.com/hsoft/dupeguru/issues), _issue types_, _workflow status_, _UI scope_.
+There are 3 kinds of [labels](https://github.com/hsoft/dupeguru/labels) in the issue system, _issue types_, _workflow status_, _UI scope_.
 
 ### Issue types
 
