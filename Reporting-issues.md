@@ -8,7 +8,7 @@ Please search for duplicates to your issue first. Of course, this is not always 
 
 ## Titles
 
-For most issues, the guideline is simply to have a descriptive title. For "crash issues" (issues that you create because you got a traceback), use the last line of the traceback as a title (example: #313).
+For most issues, the guideline is simply to have a descriptive title. For "crash issues" (issues that you create because you got a traceback), use the last line of the traceback as a title ([example](https://github.com/hsoft/dupeguru/issues/313)).
 
 ## Labels
 
